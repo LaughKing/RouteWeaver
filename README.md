@@ -28,6 +28,7 @@
 
 ## 📰 News
 
+- **[2026-12]** RouteWeaver has been accepted at **ICLR**! 🎉
 - **[2026-10]** Paper released on [arXiv](https://arxiv.org/abs/2610.19705).
 - **[2026-10]** Code released, the trained router is on the Hub, and the
   [project page](https://laughking.github.io/RouteWeaver/) is up.
